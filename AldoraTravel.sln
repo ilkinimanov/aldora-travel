@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{90700212-5B81-4CC3-849A-F31EB966C90E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AldoraTravel.API", "src\AldoraTravel.API\AldoraTravel.API.csproj", "{53AB7FCD-642F-4429-B800-0E1F1A371C4C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AldoraTravel.Domain", "src\AldoraTravel.Domain\AldoraTravel.Domain.csproj", "{965608C5-282F-497C-B4B1-DDB4BCEA96AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AldoraTravel.Infrastructure", "src\AldoraTravel.Infrastructure\AldoraTravel.Infrastructure.csproj", "{9438C7B7-C8F6-49AF-8E60-326717BDBC1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AldoraTravel.Application", "src\AldoraTravel.Application\AldoraTravel.Application.csproj", "{FA44DB07-940B-4532-91E1-1D0B1B2D67D2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53AB7FCD-642F-4429-B800-0E1F1A371C4C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53AB7FCD-642F-4429-B800-0E1F1A371C4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53AB7FCD-642F-4429-B800-0E1F1A371C4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53AB7FCD-642F-4429-B800-0E1F1A371C4C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{965608C5-282F-497C-B4B1-DDB4BCEA96AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{965608C5-282F-497C-B4B1-DDB4BCEA96AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{965608C5-282F-497C-B4B1-DDB4BCEA96AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{965608C5-282F-497C-B4B1-DDB4BCEA96AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9438C7B7-C8F6-49AF-8E60-326717BDBC1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9438C7B7-C8F6-49AF-8E60-326717BDBC1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9438C7B7-C8F6-49AF-8E60-326717BDBC1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9438C7B7-C8F6-49AF-8E60-326717BDBC1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA44DB07-940B-4532-91E1-1D0B1B2D67D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA44DB07-940B-4532-91E1-1D0B1B2D67D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA44DB07-940B-4532-91E1-1D0B1B2D67D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA44DB07-940B-4532-91E1-1D0B1B2D67D2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{53AB7FCD-642F-4429-B800-0E1F1A371C4C} = {90700212-5B81-4CC3-849A-F31EB966C90E}
+		{965608C5-282F-497C-B4B1-DDB4BCEA96AB} = {90700212-5B81-4CC3-849A-F31EB966C90E}
+		{9438C7B7-C8F6-49AF-8E60-326717BDBC1D} = {90700212-5B81-4CC3-849A-F31EB966C90E}
+		{FA44DB07-940B-4532-91E1-1D0B1B2D67D2} = {90700212-5B81-4CC3-849A-F31EB966C90E}
+	EndGlobalSection
+EndGlobal
